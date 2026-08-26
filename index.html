@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
   <!-- SEO -->
-  <title>NOAR by SCO | Studios e Apartamentos no Bairro Patrimônio – Uberlândia</title>
-  <meta name="description" content="Conheça o NOAR by SCO: studios com varanda, studios duplex e apartamentos de 2 quartos a 400m do Praia Clube. Bairro Patrimônio, Zona Sul de Uberlândia.">
+  <title>NOAR by SCO | Studios e Apartamentos no Bairro Copacabana – Uberlândia</title>
+  <meta name="description" content="Conheça o NOAR by SCO: studios com varanda, studios duplex e apartamentos de 2 quartos a 400m do Praia Clube. Bairro Copacabana, Zona Sul de Uberlândia.">
   <link rel="canonical" href="https://noarbysco.com.br/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="NOAR by SCO | Eleve o seu viver">
-  <meta property="og:description" content="Studios, duplex e apartamentos a 400 metros do Praia Clube, no Bairro Patrimônio em Uberlândia/MG.">
+  <meta property="og:description" content="Studios, duplex e apartamentos a 400 metros do Praia Clube, no Bairro Copacabana em Uberlândia/MG.">
   <meta property="og:image" content="https://scoconstrutora.com.br/images/capa.jpg">
   <meta property="og:url" content="https://noarbysco.com.br/">
   <meta property="og:locale" content="pt_BR">
@@ -21,7 +21,7 @@
   <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Google Analytics 4 (Oficial SCO) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J6CTL7S8ZM"></script>
@@ -51,7 +51,7 @@
 
   <style>
     /* ============================================================
-       DESIGN SYSTEM NOAR — OTIMIZADO PARA DESKTOP & MOBILE
+       DESIGN SYSTEM NOAR — OTIMIZADO, COMPACTO & PREMIUM
        ============================================================ */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -60,6 +60,7 @@
     }
 
     :root {
+      /* Cores Principais */
       --bg-main:          #FAF7F2;
       --bg-card:          #FFFFFF;
       --bg-soft:          #F3ECE1;
@@ -70,7 +71,7 @@
       --terracotta:       #D3592A;
       --terracotta-hover: #B8471D;
       --terracotta-soft:  #FBEFE9;
-      --terracotta-glow:  rgba(211, 89, 42, 0.28);
+      --terracotta-glow:  rgba(211, 89, 42, 0.22);
       
       --amber-gold:       #DF9835;
       --amber-soft:       #FCF3E5;
@@ -88,18 +89,18 @@
       --font-serif:       'Playfair Display', Georgia, serif;
       --font-sans:        'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 
-      --radius-sm:        8px;
-      --radius-md:        16px;
-      --radius-lg:        24px;
+      --radius-sm:        6px;
+      --radius-md:        12px;
+      --radius-lg:        18px;
       --radius-full:      9999px;
       
-      --shadow-sm:        0 4px 16px rgba(20, 25, 30, 0.04);
-      --shadow-md:        0 12px 32px rgba(20, 25, 30, 0.07);
-      --shadow-lg:        0 24px 56px rgba(20, 25, 30, 0.12);
-      --shadow-glow:      0 12px 36px var(--terracotta-glow);
+      --shadow-sm:        0 2px 10px rgba(20, 25, 30, 0.04);
+      --shadow-md:        0 8px 24px rgba(20, 25, 30, 0.06);
+      --shadow-lg:        0 16px 40px rgba(20, 25, 30, 0.1);
+      --shadow-glow:      0 8px 24px var(--terracotta-glow);
 
-      --transition:       all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      --header-h:         84px;
+      --transition:       all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      --header-h:         72px;
     }
 
     html {
@@ -113,7 +114,7 @@
       font-weight: 400;
       color: var(--text-body);
       background-color: var(--bg-main);
-      line-height: 1.65;
+      line-height: 1.55;
       overflow-x: hidden;
       width: 100%;
       position: relative;
@@ -142,25 +143,25 @@
 
     .container {
       width: 100%;
-      max-width: 1200px;
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 20px;
     }
 
-    /* Badges */
+    /* Badges Compactos */
     .badge-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 6px 18px;
+      gap: 6px;
+      padding: 4px 14px;
       border-radius: var(--radius-full);
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 18px;
+      margin-bottom: 12px;
       border: 1px solid transparent;
-      line-height: 1.3;
+      line-height: 1.2;
     }
 
     .badge-terracotta {
@@ -182,17 +183,17 @@
     }
 
     .badge-on-dark {
-      background: rgba(211, 89, 42, 0.2);
+      background: rgba(211, 89, 42, 0.18);
       color: #FFAA88;
-      border-color: rgba(255, 170, 136, 0.3);
+      border-color: rgba(255, 170, 136, 0.25);
     }
 
-    /* Tipografia com clamp fluido */
+    /* Tipografia Fluida & Proporcional */
     .heading-display {
       font-family: var(--font-serif);
-      font-size: clamp(2.1rem, 4.8vw, 3.8rem);
+      font-size: clamp(2rem, 4.2vw, 3.4rem);
       font-weight: 600;
-      line-height: 1.16;
+      line-height: 1.14;
       color: var(--text-heading);
       letter-spacing: -0.02em;
     }
@@ -205,9 +206,9 @@
 
     .heading-section {
       font-family: var(--font-serif);
-      font-size: clamp(1.75rem, 3.6vw, 2.8rem);
+      font-size: clamp(1.6rem, 3.2vw, 2.4rem);
       font-weight: 600;
-      line-height: 1.22;
+      line-height: 1.2;
       color: var(--text-heading);
     }
 
@@ -218,23 +219,23 @@
     }
 
     .lead-paragraph {
-      font-size: clamp(0.98rem, 1.2vw, 1.1rem);
+      font-size: clamp(0.92rem, 1.1vw, 1.05rem);
       font-weight: 400;
       color: var(--text-body);
-      line-height: 1.7;
+      line-height: 1.6;
     }
 
-    /* Botões Touch-Friendly */
+    /* Botões Otimizados */
     .btn-action {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      padding: 16px 36px;
-      min-height: 52px;
+      gap: 8px;
+      padding: 13px 28px;
+      min-height: 46px;
       background: linear-gradient(135deg, var(--terracotta) 0%, #E26838 100%);
       color: #FFFFFF;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       font-weight: 600;
       border-radius: var(--radius-full);
       box-shadow: var(--shadow-glow);
@@ -245,8 +246,8 @@
 
     .btn-action:hover {
       background: linear-gradient(135deg, var(--terracotta-hover) 0%, var(--terracotta) 100%);
-      transform: translateY(-2px);
-      box-shadow: 0 16px 40px rgba(211, 89, 42, 0.4);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(211, 89, 42, 0.35);
     }
 
     .btn-action:active {
@@ -257,13 +258,13 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 15px 32px;
-      min-height: 52px;
+      gap: 6px;
+      padding: 12px 24px;
+      min-height: 46px;
       background: #FFFFFF;
       color: var(--text-heading);
       border: 1.5px solid #DDD6CB;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 600;
       border-radius: var(--radius-full);
       transition: var(--transition);
@@ -274,7 +275,7 @@
       border-color: var(--terracotta);
       color: var(--terracotta);
       background: var(--terracotta-soft);
-      transform: translateY(-2px);
+      transform: translateY(-1px);
     }
 
     .btn-full-width {
@@ -282,7 +283,7 @@
     }
 
     /* ============================================================
-       HEADER FIXO COM LOGO NÍTIDA EM ALTO CONTRASTE
+       HEADER FIXO COMPACTO
        ============================================================ */
     .header-bar {
       position: fixed;
@@ -294,16 +295,16 @@
       display: flex;
       align-items: center;
       background: rgba(250, 247, 242, 0.95);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid rgba(20, 25, 30, 0.08);
       transition: var(--transition);
     }
 
     .header-bar.is-scrolled {
       background: rgba(255, 255, 255, 0.98);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-      height: 72px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      height: 64px;
     }
 
     .header-content {
@@ -311,83 +312,73 @@
       align-items: center;
       justify-content: space-between;
       width: 100%;
-      gap: 16px;
+      gap: 12px;
     }
 
     .brand-logo-wrap {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       flex-shrink: 0;
     }
 
     .brand-logo-img {
-      height: 44px;
+      height: 38px;
       width: auto;
       object-fit: contain;
       filter: brightness(0.12) contrast(1.2);
       transition: var(--transition);
     }
 
-    .brand-logo-wrap:hover .brand-logo-img {
-      filter: brightness(0.2) sepia(1) hue-rotate(330deg) saturate(3);
-    }
-
     .brand-text-fallback {
       font-family: var(--font-serif);
-      font-size: 1.5rem;
+      font-size: 1.35rem;
       font-weight: 700;
       color: var(--text-heading);
-      letter-spacing: 0.06em;
+      letter-spacing: 0.04em;
     }
 
     .brand-text-fallback span {
       font-family: var(--font-sans);
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       font-weight: 600;
       color: var(--terracotta);
-      margin-left: 4px;
+      margin-left: 3px;
     }
 
     .header-btn {
-      padding: 10px 24px;
-      min-height: 42px;
-      font-size: 0.86rem;
+      padding: 9px 20px;
+      min-height: 38px;
+      font-size: 0.82rem;
       flex-shrink: 0;
     }
 
     /* ============================================================
-       HERO: SOLAR & EQUILIBRADO
+       HERO: COM PLANO DE FUNDO CONCEITUAL
        ============================================================ */
     .hero-container {
       position: relative;
-      padding-top: calc(var(--header-h) + 40px);
-      padding-bottom: 80px;
-      background: radial-gradient(circle at 85% 15%, rgba(211, 89, 42, 0.09) 0%, transparent 45%),
-                  radial-gradient(circle at 10% 60%, rgba(223, 152, 53, 0.08) 0%, transparent 40%),
-                  var(--bg-main);
+      padding-top: calc(var(--header-h) + 36px);
+      padding-bottom: 56px;
+      background: linear-gradient(135deg, rgba(250, 247, 242, 0.90) 0%, rgba(250, 247, 242, 0.78) 50%, rgba(250, 247, 242, 0.90) 100%),
+                  url('hero-bg.png') center/cover no-repeat;
       overflow: hidden;
-    }
-
-    .hero-layout-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 56px;
-      align-items: center;
+      text-align: center;
     }
 
     .hero-text-content {
-      max-width: 580px;
+      max-width: 780px;
+      margin: 0 auto;
     }
 
     .hero-title {
       font-family: var(--font-serif);
-      font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+      font-size: clamp(2.3rem, 4.8vw, 3.9rem);
       font-weight: 600;
       line-height: 1.12;
       color: var(--text-heading);
       letter-spacing: -0.02em;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
 
     .hero-title em {
@@ -400,40 +391,46 @@
     }
 
     .hero-subtitle {
-      font-size: clamp(1rem, 1.4vw, 1.15rem);
+      font-size: clamp(1rem, 1.3vw, 1.14rem);
       font-weight: 400;
       color: var(--text-body);
-      line-height: 1.7;
-      margin-bottom: 32px;
+      line-height: 1.65;
+      margin: 0 auto 28px;
+      max-width: 620px;
     }
 
     .hero-cta-group {
       display: flex;
       align-items: center;
-      gap: 16px;
+      justify-content: center;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 40px;
+      margin-bottom: 34px;
     }
 
     .hero-metrics-bar {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 14px;
-      padding: 18px 22px;
-      background: var(--bg-card);
+      padding: 16px 22px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border-radius: var(--radius-md);
-      border: 1px solid rgba(20, 25, 30, 0.07);
+      border: 1px solid rgba(20, 25, 30, 0.08);
       box-shadow: var(--shadow-sm);
+      max-width: 720px;
+      margin: 0 auto;
     }
 
     .metric-item {
-      border-left: 3px solid var(--terracotta);
-      padding-left: 12px;
+      border-left: 2.5px solid var(--terracotta);
+      padding-left: 10px;
     }
 
     .metric-val {
       font-family: var(--font-serif);
-      font-size: 1.35rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: var(--text-heading);
       display: block;
@@ -441,12 +438,12 @@
     }
 
     .metric-label {
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--text-muted);
-      margin-top: 4px;
+      margin-top: 3px;
       display: block;
     }
 
@@ -456,31 +453,31 @@
 
     .hero-visual-img {
       width: 100%;
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-lg);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
       object-fit: cover;
-      aspect-ratio: 4/3.2;
-      border: 6px solid #FFFFFF;
+      aspect-ratio: 4/3;
+      border: 4px solid #FFFFFF;
     }
 
     .hero-floating-card {
       position: absolute;
-      bottom: -20px;
-      left: -20px;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(14px);
-      padding: 14px 20px;
+      bottom: -14px;
+      left: -14px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 10px 16px;
       border-radius: var(--radius-md);
       box-shadow: var(--shadow-md);
       border: 1px solid rgba(20, 25, 30, 0.08);
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .hero-floating-icon {
-      width: 42px;
-      height: 42px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       background: var(--sage-soft);
       color: var(--sage-green);
@@ -491,44 +488,45 @@
     }
 
     .hero-floating-text strong {
-      font-size: 0.92rem;
+      font-size: 0.86rem;
       color: var(--text-heading);
       display: block;
+      line-height: 1.2;
     }
 
     .hero-floating-text span {
-      font-size: 0.74rem;
+      font-size: 0.7rem;
       color: var(--text-muted);
     }
 
     /* ============================================================
-       SEÇÃO: TIPOLOGIAS
+       SEÇÃO: TIPOLOGIAS & PLANTAS
        ============================================================ */
     .section-pad {
-      padding: 96px 0;
+      padding: 64px 0;
     }
 
     .section-header-center {
       text-align: center;
-      max-width: 660px;
-      margin: 0 auto 52px;
+      max-width: 640px;
+      margin: 0 auto 36px;
     }
 
     .section-header-center .heading-section {
-      margin-bottom: 14px;
+      margin-bottom: 8px;
     }
 
     .typology-cards-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
-      margin-bottom: 40px;
+      gap: 20px;
+      margin-bottom: 10px;
     }
 
     .typology-card-box {
       background: var(--bg-card);
-      border-radius: var(--radius-lg);
-      padding: 36px 28px;
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
       border: 1px solid rgba(20, 25, 30, 0.08);
       box-shadow: var(--shadow-sm);
       display: flex;
@@ -539,7 +537,7 @@
     }
 
     .typology-card-box:hover {
-      transform: translateY(-6px);
+      transform: translateY(-3px);
       box-shadow: var(--shadow-md);
       border-color: rgba(211, 89, 42, 0.3);
     }
@@ -547,38 +545,39 @@
     .typology-card-box.highlight-card {
       background: #FFFDF9;
       border: 2px solid var(--terracotta);
-      box-shadow: 0 16px 40px rgba(211, 89, 42, 0.12);
+      box-shadow: 0 10px 30px rgba(211, 89, 42, 0.1);
     }
 
     .typology-title {
       font-family: var(--font-serif);
-      font-size: 1.55rem;
+      font-size: 1.35rem;
       font-weight: 700;
       color: var(--text-heading);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .typology-size {
-      font-size: 1.05rem;
+      font-size: 0.98rem;
       font-weight: 600;
       color: var(--terracotta);
-      margin-bottom: 22px;
+      margin-bottom: 16px;
     }
 
     .typology-bullets {
       list-style: none;
-      margin-bottom: 30px;
+      margin-bottom: 22px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 8px;
     }
 
     .typology-bullets li {
-      font-size: 0.9rem;
+      font-size: 0.86rem;
       color: var(--text-body);
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      line-height: 1.35;
     }
 
     .typology-bullets li svg {
@@ -587,13 +586,14 @@
     }
 
     /* ============================================================
-       SEÇÃO: DIFERENCIAIS (DARK)
+       SEÇÃO: DIFERENCIAIS (DARK COMPACTO)
        ============================================================ */
     .differentials-dark-section {
       background: var(--bg-dark);
       color: var(--text-white);
       position: relative;
       overflow: hidden;
+      padding: 60px 0;
     }
 
     .differentials-dark-section::before {
@@ -602,9 +602,9 @@
       top: 0;
       left: 50%;
       transform: translateX(-50%);
-      width: 900px;
-      height: 450px;
-      background: radial-gradient(circle, rgba(211, 89, 42, 0.18) 0%, transparent 65%);
+      width: 700px;
+      height: 350px;
+      background: radial-gradient(circle, rgba(211, 89, 42, 0.15) 0%, transparent 65%);
       pointer-events: none;
     }
 
@@ -619,7 +619,7 @@
     .diff-cards-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      gap: 14px;
       position: relative;
       z-index: 2;
     }
@@ -628,51 +628,50 @@
       background: var(--bg-dark-card);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: var(--radius-md);
-      padding: 26px 20px;
+      padding: 18px 14px;
       text-align: center;
       transition: var(--transition);
     }
 
     .diff-box:hover {
       background: rgba(255, 255, 255, 0.07);
-      border-color: rgba(211, 89, 42, 0.5);
-      transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+      border-color: rgba(211, 89, 42, 0.4);
+      transform: translateY(-2px);
     }
 
     .diff-icon-circle {
-      width: 52px;
-      height: 52px;
+      width: 42px;
+      height: 42px;
       border-radius: var(--radius-sm);
       background: rgba(211, 89, 42, 0.15);
       color: #FFAA88;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 0 auto 16px;
-      border: 1px solid rgba(211, 89, 42, 0.3);
+      margin: 0 auto 10px;
+      border: 1px solid rgba(211, 89, 42, 0.25);
     }
 
     .diff-icon-circle svg {
-      width: 26px;
-      height: 26px;
+      width: 22px;
+      height: 22px;
     }
 
     .diff-box p {
-      font-size: 0.88rem;
+      font-size: 0.82rem;
       font-weight: 400;
       color: #CAD4DF;
-      line-height: 1.45;
+      line-height: 1.35;
     }
 
     /* ============================================================
-       SEÇÃO: ÁREAS COMUNS — GRADE PERFEITA
+       SEÇÃO: ÁREAS COMUNS — GRADE SEM ESPAÇOS VAZIOS
        ============================================================ */
     .amenities-mosaic-wrap {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      grid-auto-rows: 290px;
-      gap: 22px;
+      grid-auto-rows: 240px;
+      gap: 16px;
     }
 
     .amenity-photo-card {
@@ -692,47 +691,80 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .amenity-photo-card:hover img {
-      transform: scale(1.05);
+      transform: scale(1.04);
     }
 
     .amenity-gradient-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, transparent 35%, rgba(18, 25, 33, 0.85) 100%);
+      background: linear-gradient(180deg, transparent 40%, rgba(18, 25, 33, 0.85) 100%);
       display: flex;
       align-items: flex-end;
-      padding: 24px;
+      padding: 16px;
     }
 
     .amenity-caption-name {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
+      font-size: 1.08rem;
       font-weight: 600;
       color: #FFFFFF;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+    }
+
+    /* Traço Laranja Minimalista */
+    .section-accent-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 0;
+      background: var(--bg-soft);
+      position: relative;
+    }
+
+    .accent-orange-pill {
+      width: 72px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--terracotta) 0%, var(--amber-gold) 100%);
+      border-radius: var(--radius-full);
+      box-shadow: 0 2px 8px rgba(211, 89, 42, 0.25);
     }
 
     /* ============================================================
-       SEÇÃO: LOCALIZAÇÃO
+       SEÇÃO: LOCALIZAÇÃO CONECTADA
        ============================================================ */
     .location-split-grid {
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
-      gap: 60px;
+      gap: 36px;
       align-items: center;
+    }
+
+    .location-map-container {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .google-maps-embed-frame {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 3px solid #FFFFFF;
+      background: #E8E2D6;
     }
 
     .location-photo-frame {
       position: relative;
-      border-radius: var(--radius-lg);
+      border-radius: var(--radius-md);
       overflow: hidden;
-      box-shadow: var(--shadow-lg);
+      box-shadow: var(--shadow-md);
       background: #E8E2D6;
-      border: 5px solid #FFFFFF;
+      border: 4px solid #FFFFFF;
     }
 
     .location-photo-frame img {
@@ -743,61 +775,65 @@
 
     .location-floating-tag {
       position: absolute;
-      top: 20px;
-      left: 20px;
+      top: 10px;
+      left: 10px;
       background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(10px);
-      padding: 12px 20px;
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(6px);
+      padding: 4px 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
       border: 1px solid rgba(20, 25, 30, 0.08);
+      pointer-events: none;
     }
 
     .location-floating-tag strong {
       font-family: var(--font-serif);
-      font-size: 1.2rem;
+      font-size: 0.8rem;
       color: var(--terracotta);
       display: block;
+      line-height: 1.1;
     }
 
     .location-floating-tag span {
-      font-size: 0.74rem;
-      font-weight: 600;
+      font-size: 0.55rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.04em;
       color: var(--text-muted);
+      display: block;
+      margin-top: 1px;
     }
 
     .location-list-items {
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      margin: 26px 0 32px;
+      gap: 10px;
+      margin: 18px 0 24px;
     }
 
     .location-point-row {
       display: flex;
       align-items: flex-start;
-      gap: 14px;
-      padding: 16px 20px;
+      gap: 12px;
+      padding: 12px 16px;
       background: var(--bg-card);
-      border-radius: var(--radius-md);
+      border-radius: var(--radius-sm);
       border: 1px solid rgba(20, 25, 30, 0.07);
       box-shadow: var(--shadow-sm);
     }
 
     .location-point-row svg {
-      width: 22px;
-      height: 22px;
+      width: 18px;
+      height: 18px;
       color: var(--terracotta);
       flex-shrink: 0;
       margin-top: 2px;
     }
 
     .location-point-row p {
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       color: var(--text-body);
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
     .location-point-row strong {
@@ -811,78 +847,78 @@
     .investor-split-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 56px;
+      gap: 36px;
       align-items: center;
     }
 
     .investor-cards-wrap {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 12px;
     }
 
     .inv-card-benefit {
       background: var(--bg-card);
-      border-radius: var(--radius-md);
-      padding: 24px 20px;
+      border-radius: var(--radius-sm);
+      padding: 18px 16px;
       border: 1px solid rgba(20, 25, 30, 0.07);
       box-shadow: var(--shadow-sm);
       transition: var(--transition);
     }
 
     .inv-card-benefit:hover {
-      transform: translateY(-3px);
+      transform: translateY(-2px);
       box-shadow: var(--shadow-md);
       border-color: rgba(211, 89, 42, 0.3);
     }
 
     .inv-card-benefit svg {
-      width: 28px;
-      height: 28px;
+      width: 24px;
+      height: 24px;
       color: var(--terracotta);
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
     .inv-card-benefit h4 {
       font-family: var(--font-serif);
-      font-size: 1.05rem;
+      font-size: 0.95rem;
       font-weight: 700;
       color: var(--text-heading);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .inv-card-benefit p {
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       color: var(--text-body);
-      line-height: 1.5;
+      line-height: 1.4;
     }
 
     .inv-notice-banner {
-      margin-top: 24px;
-      padding: 14px 18px;
+      margin-top: 18px;
+      padding: 12px 14px;
       background: rgba(211, 89, 42, 0.08);
       border-radius: var(--radius-sm);
       border-left: 3px solid var(--terracotta);
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       color: var(--text-body);
-      line-height: 1.55;
+      line-height: 1.45;
     }
 
     /* ============================================================
-       SEÇÃO: FICHA DE CADASTRO FINAL
+       SEÇÃO: FICHA DE CADASTRO FINAL COMPACTA & EFICIENTE
        ============================================================ */
     .final-form-section {
       background: linear-gradient(180deg, var(--bg-main) 0%, #F4ECE0 100%);
-      padding: 104px 0;
+      padding: 72px 0 54px;
       position: relative;
     }
 
     .final-form-card {
-      max-width: 740px;
+      max-width: 680px;
       margin: 0 auto;
       background: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 48px 44px;
+      border-radius: var(--radius-md);
+      padding: 38px 36px;
       box-shadow: var(--shadow-lg);
       border: 1px solid rgba(20, 25, 30, 0.08);
       position: relative;
@@ -895,36 +931,36 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 5px;
+      height: 4px;
       background: linear-gradient(90deg, var(--terracotta) 0%, var(--amber-gold) 50%, var(--sage-green) 100%);
     }
 
     .form-header-box {
       text-align: center;
-      margin-bottom: 32px;
+      margin-bottom: 24px;
     }
 
     .form-header-box .heading-section {
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .form-header-box p {
-      font-size: 1rem;
+      font-size: 0.92rem;
       color: var(--text-body);
     }
 
     .input-field-wrap {
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .input-label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
       color: var(--text-heading);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .input-label .required-star {
@@ -934,13 +970,13 @@
     .text-input,
     .select-input {
       width: 100%;
-      padding: 14px 18px;
-      min-height: 50px;
+      padding: 12px 16px;
+      min-height: 46px;
       border: 1.5px solid #E2D9CD;
       border-radius: var(--radius-sm);
       background: #FFFFFF;
       font-family: var(--font-sans);
-      font-size: 0.96rem;
+      font-size: 0.92rem;
       color: var(--text-heading);
       transition: var(--transition);
       outline: none;
@@ -951,7 +987,7 @@
     .text-input:focus,
     .select-input:focus {
       border-color: var(--terracotta);
-      box-shadow: 0 0 0 3px rgba(211, 89, 42, 0.14);
+      box-shadow: 0 0 0 3px rgba(211, 89, 42, 0.12);
     }
 
     .text-input.has-error,
@@ -962,9 +998,9 @@
 
     .error-feedback {
       display: none;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: #D32F2F;
-      margin-top: 5px;
+      margin-top: 4px;
       font-weight: 500;
     }
 
@@ -980,7 +1016,7 @@
     .custom-select-holder::after {
       content: '';
       position: absolute;
-      right: 18px;
+      right: 16px;
       top: 50%;
       transform: translateY(-50%);
       width: 0;
@@ -994,29 +1030,29 @@
     .form-dual-columns {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 14px;
     }
 
     .privacy-terms-row {
       display: flex;
       align-items: flex-start;
-      gap: 12px;
-      margin: 20px 0 24px;
+      gap: 10px;
+      margin: 16px 0 20px;
     }
 
     .privacy-terms-row input[type="checkbox"] {
-      width: 18px;
-      height: 18px;
-      margin-top: 3px;
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
       accent-color: var(--terracotta);
       cursor: pointer;
       flex-shrink: 0;
     }
 
     .privacy-terms-row label {
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       color: var(--text-body);
-      line-height: 1.5;
+      line-height: 1.45;
       cursor: pointer;
     }
 
@@ -1027,45 +1063,45 @@
     .success-confirmation-panel {
       display: none;
       text-align: center;
-      padding: 40px 20px;
+      padding: 30px 16px;
     }
 
     .success-check-badge {
-      width: 70px;
-      height: 70px;
+      width: 60px;
+      height: 60px;
       border-radius: 50%;
       background: var(--sage-soft);
       color: var(--sage-green);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 0 auto 20px;
+      margin: 0 auto 16px;
     }
 
     /* ============================================================
-       RODAPÉ OFICIAL
+       RODAPÉ OFICIAL & AVISO LEGAL
        ============================================================ */
     .footer-section {
       background: #0E1318;
       color: #8C99A8;
-      padding: 60px 0 40px;
-      font-size: 0.78rem;
-      line-height: 1.7;
+      padding: 48px 0 32px;
+      font-size: 0.75rem;
+      line-height: 1.6;
     }
 
     .footer-brand-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 28px;
+      padding-bottom: 20px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      margin-bottom: 28px;
+      margin-bottom: 22px;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 14px;
     }
 
     .footer-logo-img {
-      height: 38px;
+      height: 32px;
       width: auto;
       filter: brightness(2.4) grayscale(0.4);
     }
@@ -1073,9 +1109,10 @@
     .footer-insta-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       color: #CAD5E2;
       font-weight: 500;
+      font-size: 0.8rem;
     }
 
     .footer-insta-btn:hover {
@@ -1083,18 +1120,18 @@
     }
 
     .footer-legal-copy p + p {
-      margin-top: 10px;
+      margin-top: 8px;
     }
 
     .footer-bottom-credits {
-      margin-top: 32px;
-      padding-top: 22px;
+      margin-top: 24px;
+      padding-top: 18px;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       color: #606C7A;
     }
 
@@ -1103,43 +1140,43 @@
        ============================================================ */
     .wa-floating-anchor {
       position: fixed;
-      bottom: 28px;
-      right: 26px;
+      bottom: 24px;
+      right: 24px;
       z-index: 950;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .wa-circle-btn {
-      width: 58px;
-      height: 58px;
+      width: 54px;
+      height: 54px;
       border-radius: 50%;
       background: #25D366;
       color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 26px rgba(37, 211, 102, 0.45);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
       transition: var(--transition);
     }
 
     .wa-circle-btn:hover {
-      transform: scale(1.08);
-      box-shadow: 0 12px 34px rgba(37, 211, 102, 0.6);
+      transform: scale(1.06);
+      box-shadow: 0 8px 26px rgba(37, 211, 102, 0.55);
     }
 
     .wa-circle-btn svg {
-      width: 30px;
-      height: 30px;
+      width: 28px;
+      height: 28px;
     }
 
     .wa-speech-bubble {
       background: var(--bg-dark);
       color: #FFFFFF;
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 500;
-      padding: 8px 16px;
+      padding: 6px 14px;
       border-radius: var(--radius-full);
       box-shadow: var(--shadow-md);
       display: none;
@@ -1153,7 +1190,7 @@
     }
 
     /* ============================================================
-       BARRA STICKY INFERIOR (MOBILE EXCLUSIVO)
+       BARRA STICKY INFERIOR (MOBILE COMPACTA & PROPORCIONAL)
        ============================================================ */
     .mobile-action-bar {
       display: none;
@@ -1162,26 +1199,27 @@
       left: 0;
       right: 0;
       z-index: 950;
-      background: rgba(255, 255, 255, 0.98);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      padding: 12px 18px calc(12px + env(safe-area-inset-bottom, 0px));
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 8px 14px calc(8px + env(safe-area-inset-bottom, 0px));
       border-top: 1px solid rgba(20, 25, 30, 0.08);
-      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
-      gap: 12px;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+      gap: 10px;
       align-items: center;
     }
 
     .mobile-action-bar .btn-action {
       flex: 1;
-      padding: 14px 18px;
-      min-height: 48px;
-      font-size: 0.92rem;
+      padding: 10px 14px;
+      min-height: 42px;
+      font-size: 0.84rem;
+      border-radius: var(--radius-full);
     }
 
     .mobile-wa-icon-link {
-      width: 48px;
-      height: 48px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       background: #25D366;
       color: #FFFFFF;
@@ -1189,48 +1227,37 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+      box-shadow: 0 3px 10px rgba(37, 211, 102, 0.3);
     }
 
     .mobile-wa-icon-link svg {
-      width: 26px;
-      height: 26px;
-    }
-
-    .fade-in-entry {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .fade-in-entry.visible {
-      opacity: 1;
-      transform: translateY(0);
+      width: 22px;
+      height: 22px;
     }
 
     /* ============================================================
-       RESPONSIVIDADE REFINADA (TABLET: 1024px e SMARTPHONE: 768px/640px)
+       RESPONSIVIDADE REFINADA (TABLET & SMARTPHONE)
        ============================================================ */
     @media (max-width: 1024px) {
       .hero-layout-grid {
         grid-template-columns: 1fr;
-        gap: 48px;
+        gap: 36px;
       }
       .hero-text-content {
         max-width: 100%;
       }
       .typology-cards-grid {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 16px;
       }
       .diff-cards-grid {
         grid-template-columns: repeat(2, 1fr);
-        gap: 16px;
+        gap: 12px;
       }
       .amenities-mosaic-wrap {
         grid-template-columns: 1fr 1fr;
-        grid-auto-rows: 260px;
-        gap: 16px;
+        grid-auto-rows: 220px;
+        gap: 12px;
       }
       .amenity-photo-card.span-2-wide {
         grid-column: span 2;
@@ -1238,80 +1265,125 @@
       .location-split-grid,
       .investor-split-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 32px;
       }
     }
 
     @media (max-width: 768px) {
       :root {
-        --header-h: 70px;
+        --header-h: 60px;
       }
       .container {
-        padding: 0 20px;
+        padding: 0 16px;
       }
       .section-pad {
-        padding: 72px 0;
+        padding: 48px 0;
       }
-      .hero-container {
-        padding-top: calc(var(--header-h) + 24px);
-        padding-bottom: 60px;
-      }
-      .hero-title {
-        margin-bottom: 16px;
-      }
-      .hero-subtitle {
+      .section-header-center {
         margin-bottom: 24px;
       }
+      .hero-container {
+        padding-top: calc(var(--header-h) + 16px);
+        padding-bottom: 40px;
+      }
+      .hero-title {
+        margin-bottom: 12px;
+      }
+      .hero-subtitle {
+        margin-bottom: 18px;
+      }
       .hero-cta-group {
-        margin-bottom: 32px;
+        margin-bottom: 22px;
         flex-direction: column;
         align-items: stretch;
+        gap: 10px;
       }
       .hero-cta-group .btn-action,
       .hero-cta-group .btn-secondary-outline {
         width: 100%;
+        min-height: 44px;
+        padding: 11px 18px;
+        font-size: 0.88rem;
       }
       .hero-metrics-bar {
         grid-template-columns: repeat(2, 1fr);
-        gap: 14px;
-        padding: 16px 18px;
+        gap: 10px;
+        padding: 12px 14px;
+      }
+      .metric-val {
+        font-size: 1.12rem;
+      }
+      .metric-label {
+        font-size: 0.65rem;
+      }
+      .hero-visual-frame {
+        margin-top: 6px;
+      }
+      .hero-visual-img {
+        aspect-ratio: 16/10;
+        border-width: 3px;
       }
       .hero-floating-card {
         position: relative;
         bottom: auto;
         left: auto;
-        margin-top: 16px;
+        margin-top: 12px;
         width: 100%;
+        padding: 10px 14px;
       }
       .amenities-mosaic-wrap {
         grid-template-columns: 1fr;
-        grid-auto-rows: 240px;
-        gap: 14px;
+        grid-auto-rows: 200px;
+        gap: 10px;
       }
       .amenity-photo-card.span-2-wide {
         grid-column: span 1;
       }
+      .differentials-dark-section {
+        padding: 36px 0;
+      }
       .diff-cards-grid {
         grid-template-columns: 1fr 1fr;
-        gap: 12px;
+        gap: 8px;
       }
       .diff-box {
-        padding: 20px 14px;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: var(--radius-sm);
+      }
+      .diff-icon-circle {
+        width: 32px;
+        height: 32px;
+        margin: 0;
+        flex-shrink: 0;
+        border-radius: 6px;
+      }
+      .diff-icon-circle svg {
+        width: 16px;
+        height: 16px;
+      }
+      .diff-box p {
+        font-size: 0.78rem;
+        line-height: 1.25;
+        font-weight: 500;
       }
       .investor-cards-wrap {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 10px;
       }
       .form-dual-columns {
         grid-template-columns: 1fr;
         gap: 0;
       }
       .final-form-card {
-        padding: 32px 20px;
-        border-radius: var(--radius-md);
+        padding: 24px 18px;
+        border-radius: var(--radius-sm);
       }
       .final-form-section {
-        padding: 72px 0;
+        padding: 48px 0 36px;
       }
       .mobile-action-bar {
         display: flex;
@@ -1320,36 +1392,50 @@
         display: none;
       }
       body {
-        padding-bottom: 84px; /* Garante que a barra fixa não cubra o conteúdo */
+        padding-bottom: calc(58px + env(safe-area-inset-bottom, 0px));
       }
     }
 
     @media (max-width: 480px) {
       .brand-logo-img {
-        height: 38px;
+        height: 32px;
       }
       .header-btn {
-        padding: 8px 18px;
-        font-size: 0.82rem;
+        padding: 7px 14px;
+        font-size: 0.78rem;
+        min-height: 34px;
       }
       .hero-metrics-bar {
         grid-template-columns: 1fr 1fr;
-        gap: 10px;
-        padding: 14px;
-      }
-      .metric-val {
-        font-size: 1.15rem;
-      }
-      .metric-label {
-        font-size: 0.68rem;
+        gap: 8px;
+        padding: 10px 12px;
       }
       .diff-cards-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+      .diff-box {
+        padding: 8px 10px;
+        gap: 8px;
+      }
+      .diff-icon-circle {
+        width: 28px;
+        height: 28px;
+      }
+      .diff-icon-circle svg {
+        width: 14px;
+        height: 14px;
+      }
+      .diff-box p {
+        font-size: 0.72rem;
+      }
+      .typology-card-box {
+        padding: 20px 16px;
       }
       .footer-bottom-credits {
         flex-direction: column;
         text-align: center;
-        gap: 8px;
+        gap: 6px;
       }
     }
   </style>
@@ -1357,7 +1443,7 @@
 <body>
 
   <!-- ============================================================
-       HEADER COM LOGO NÍTIDA EM ALTO CONTRASTE
+       HEADER FIXO OTIMIZADO
        ============================================================ -->
   <header class="header-bar" id="mainHeader">
     <div class="container">
@@ -1367,8 +1453,8 @@
             src="https://scoconstrutora.com.br/images/noar-logo.png" 
             alt="NOAR by SCO" 
             class="brand-logo-img"
-            width="150"
-            height="44"
+            width="135"
+            height="38"
             onerror="this.style.display='none'; document.getElementById('headerFallback').style.display='block';"
           >
           <div class="brand-text-fallback" id="headerFallback" style="display:none;">
@@ -1385,79 +1471,53 @@
 
   <main>
     <!-- ============================================================
-         HERO
+         HERO: COMPACTO, ELEGANTE & CONVERSIVO
          ============================================================ -->
     <section class="hero-container" id="hero" aria-label="Apresentação NOAR">
       <div class="container">
-        <div class="hero-layout-grid">
+        <div class="hero-text-content">
+          <span class="badge-pill badge-terracotta">
+            <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+            Bairro Copacabana · Zona Sul · Uberlândia
+          </span>
 
-          <!-- Copy e Métricas -->
-          <div class="hero-text-content">
-            <span class="badge-pill badge-terracotta">
-              <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
-              Bairro Patrimônio · Zona Sul · Uberlândia
-            </span>
+          <h1 class="hero-title">
+            Eleve o <em>seu viver</em>.
+          </h1>
 
-            <h1 class="hero-title">
-              Eleve o <em>seu viver</em>.
-            </h1>
+          <p class="hero-subtitle">
+            Studios, duplex e apartamentos de 2 quartos a 400 metros do Praia Clube, em um dos endereços mais consolidados de Uberlândia.
+          </p>
 
-            <p class="hero-subtitle">
-              Studios, duplex e apartamentos de 2 quartos a 400 metros do Praia Clube, em um dos endereços mais consolidados e desejados de Uberlândia.
-            </p>
-
-            <div class="hero-cta-group">
-              <a href="#cadastro" class="btn-action" onclick="trackLeadAction('hero_cta_click')">
-                Receber Book & Condições
-                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
-              <a href="#tipologias" class="btn-secondary-outline">
-                Ver Plantas
-              </a>
-            </div>
-
-            <!-- Métricas Oficiais -->
-            <div class="hero-metrics-bar">
-              <div class="metric-item">
-                <span class="metric-val">Torre Única</span>
-                <span class="metric-label">1 Torre</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-val">14</span>
-                <span class="metric-label">Pavimentos</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-val">70</span>
-                <span class="metric-label">Unidades</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-val">400 m</span>
-                <span class="metric-label">Praia Clube</span>
-              </div>
-            </div>
+          <div class="hero-cta-group">
+            <a href="#cadastro" class="btn-action" onclick="trackLeadAction('hero_cta_click')">
+              Receber Book & Condições
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#tipologias" class="btn-secondary-outline">
+              Ver Plantas
+            </a>
           </div>
 
-          <!-- Fachada Oficial -->
-          <div class="hero-visual-frame">
-            <img 
-              src="https://scoconstrutora.com.br/images/capa.jpg" 
-              alt="Fachada NOAR by SCO" 
-              class="hero-visual-img" 
-              width="600" 
-              height="480"
-              fetchpriority="high"
-            >
-            <div class="hero-floating-card">
-              <div class="hero-floating-icon">
-                <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              </div>
-              <div class="hero-floating-text">
-                <strong>Plantas de 35 a 82 m²</strong>
-                <span>Design contemporâneo e versátil</span>
-              </div>
+          <!-- Métricas Oficiais -->
+          <div class="hero-metrics-bar">
+            <div class="metric-item">
+              <span class="metric-val">Torre Única</span>
+              <span class="metric-label">1 Torre</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">14</span>
+              <span class="metric-label">Pavimentos</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">70</span>
+              <span class="metric-label">Unidades</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">400 m</span>
+              <span class="metric-label">Praia Clube</span>
             </div>
           </div>
-
         </div>
       </div>
     </section>
@@ -1467,93 +1527,93 @@
          ============================================================ -->
     <section class="section-pad" id="tipologias" aria-label="Tipologias">
       <div class="container">
-        <div class="section-header-center fade-in-entry">
+        <div class="section-header-center">
           <span class="badge-pill badge-gold">Tipologias Oficiais</span>
           <h2 class="heading-section">Contemporâneo, funcional e cheio de <em>personalidade</em></h2>
           <p class="lead-paragraph">
-            Plantas acolhedoras pensadas tanto para moradores quanto para hóspedes e locatários de curta ou longa permanência.
+            Plantas versáteis pensadas para moradores, hóspedes e locações inteligentes.
           </p>
         </div>
 
         <div class="typology-cards-grid">
-          <!-- Card 1: Studios com Varanda -->
-          <div class="typology-card-box fade-in-entry">
+          <!-- Card 1: Studios Duplex -->
+          <div class="typology-card-box">
             <div>
-              <span class="badge-pill badge-terracotta" style="margin-bottom:18px;">60 Unidades</span>
-              <h3 class="typology-title">Studios com Varanda</h3>
-              <p class="typology-size">35,05 m² a 46,43 m²</p>
-              <ul class="typology-bullets">
-                <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  Cinco tipologias disponíveis
-                </li>
-                <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  Varanda em todas as unidades
-                </li>
-                <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  Lavanderia na unidade
-                </li>
-                <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  Preparação para ar-condicionado
-                </li>
-              </ul>
-            </div>
-            <a href="#cadastro" class="btn-secondary-outline btn-full-width" onclick="selectInterestField('Studio')">Quero conhecer as plantas</a>
-          </div>
-
-          <!-- Card 2: Studios Duplex (Destaque) -->
-          <div class="typology-card-box highlight-card fade-in-entry">
-            <div>
-              <span class="badge-pill badge-terracotta" style="background:var(--terracotta); color:#fff; margin-bottom:18px;">5 Unidades Exclusivas</span>
+              <span class="badge-pill badge-terracotta" style="margin-bottom:12px;">5 Unidades Exclusivas</span>
               <h3 class="typology-title">Studios Duplex</h3>
-              <p class="typology-size" style="color:var(--terracotta); font-weight:700;">49,38 m² a 70,27 m²</p>
+              <p class="typology-size">49,38 m² a 70,27 m²</p>
               <ul class="typology-bullets">
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Mezanino com suíte e lavabo
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Pé-direito duplo imponente
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Localizados no rooftop panorâmico
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Ao lado do Pub Lounge & Gourmet
                 </li>
               </ul>
             </div>
-            <a href="#cadastro" class="btn-action btn-full-width" onclick="selectInterestField('Studio Duplex')">Quero conhecer as plantas</a>
+            <a href="#cadastro" class="btn-secondary-outline btn-full-width" onclick="selectInterestField('Studio Duplex')">Quero conhecer as plantas</a>
+          </div>
+
+          <!-- Card 2: Studios com Varanda (Destaque Central) -->
+          <div class="typology-card-box highlight-card">
+            <div>
+              <span class="badge-pill badge-terracotta" style="background:var(--terracotta); color:#fff; margin-bottom:12px;">60 Unidades</span>
+              <h3 class="typology-title">Studios com Varanda</h3>
+              <p class="typology-size" style="color:var(--terracotta); font-weight:700;">35,05 m² a 46,43 m²</p>
+              <ul class="typology-bullets">
+                <li>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Cinco tipologias disponíveis
+                </li>
+                <li>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Varanda em todas as unidades
+                </li>
+                <li>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Lavanderia na unidade
+                </li>
+                <li>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Preparação para ar-condicionado
+                </li>
+              </ul>
+            </div>
+            <a href="#cadastro" class="btn-action btn-full-width" onclick="selectInterestField('Studio')">Quero conhecer as plantas</a>
           </div>
 
           <!-- Card 3: Apartamentos 2 Quartos -->
-          <div class="typology-card-box fade-in-entry">
+          <div class="typology-card-box">
             <div>
-              <span class="badge-pill badge-sage" style="margin-bottom:18px;">5 Unidades</span>
+              <span class="badge-pill badge-sage" style="margin-bottom:12px;">5 Unidades</span>
               <h3 class="typology-title">Aptos 2 Quartos</h3>
               <p class="typology-size" style="color:var(--sage-green);">82,79 m²</p>
               <ul class="typology-bullets">
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   2 quartos, sendo 1 suíte
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Sala de estar e jantar integradas
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   Vaga de estacionamento inclusa
                 </li>
                 <li>
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  Excelente iluminação e ventilação
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Excelente ventilação e iluminação
                 </li>
               </ul>
             </div>
@@ -1564,19 +1624,19 @@
     </section>
 
     <!-- ============================================================
-         SEÇÃO 3: DIFERENCIAIS
+         SEÇÃO 3: DIFERENCIAIS (DARK COMPACTO)
          ============================================================ -->
-    <section class="section-pad differentials-dark-section" aria-label="Diferenciais">
+    <section class="differentials-dark-section" aria-label="Diferenciais">
       <div class="container">
-        <div class="section-header-center fade-in-entry">
+        <div class="section-header-center">
           <span class="badge-pill badge-on-dark">Engenharia & Tecnologia</span>
           <h2 class="heading-section">Pensado em cada detalhe que <em>importa</em></h2>
           <p class="lead-paragraph">
-            Infraestrutura de ponta, segurança integrada e acabamentos que elevam sua experiência de viver.
+            Infraestrutura de ponta e segurança integrada para valorizar o dia a dia.
           </p>
         </div>
 
-        <div class="diff-cards-grid fade-in-entry">
+        <div class="diff-cards-grid">
           <div class="diff-box">
             <div class="diff-icon-circle">
               <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
@@ -1637,11 +1697,11 @@
     </section>
 
     <!-- ============================================================
-         SEÇÃO 4: ÁREAS COMUNS — GRADE PERFEITA E UNIFORME
+         SEÇÃO 4: ÁREAS COMUNS
          ============================================================ -->
     <section class="section-pad" aria-label="Lazer e Convivência">
       <div class="container">
-        <div class="section-header-center fade-in-entry">
+        <div class="section-header-center">
           <span class="badge-pill badge-sage">Lazer & Rooftop</span>
           <h2 class="heading-section">Espaços pensados para <em>cada momento</em></h2>
           <p class="lead-paragraph">
@@ -1649,7 +1709,7 @@
           </p>
         </div>
 
-        <div class="amenities-mosaic-wrap fade-in-entry">
+        <div class="amenities-mosaic-wrap">
           <!-- Linha 1 -->
           <div class="amenity-photo-card span-2-wide">
             <img src="https://scoconstrutora.com.br/images/lazer-lobby.jpg" alt="Lobby NOAR by SCO" loading="lazy" width="800" height="450">
@@ -1706,28 +1766,48 @@
     </section>
 
     <!-- ============================================================
-         SEÇÃO 5: LOCALIZAÇÃO PRIVILEGIADA
+         SEÇÃO 5: LOCALIZAÇÃO CONECTADA & GOOGLE MAPS EM TEMPO REAL
          ============================================================ -->
     <section class="section-pad" style="background: var(--bg-soft);" aria-label="Localização">
       <div class="container">
+        
+        <!-- Cabeçalho no topo da Seção -->
+        <div class="section-header-center">
+          <span class="badge-pill badge-terracotta">Zona Sul Nobre</span>
+          <h2 class="heading-section">É bem aqui, no Copacabana, que a cidade se <em>encontrou</em></h2>
+        </div>
+
         <div class="location-split-grid">
           
-          <div class="location-photo-frame fade-in-entry">
-            <img src="https://scoconstrutora.com.br/images/local-aerea.jpg" alt="Localização do NOAR no Bairro Patrimônio" loading="lazy" width="600" height="450">
-            <div class="location-floating-tag">
-              <strong>400 Metros</strong>
-              <span>Do Praia Clube</span>
+          <div class="location-map-container">
+            <div class="location-photo-frame">
+              <img src="https://scoconstrutora.com.br/images/local-aerea.jpg" alt="Localização do NOAR no Bairro Copacabana" loading="lazy" width="600" height="340">
+              <div class="location-floating-tag">
+                <strong>400 Metros</strong>
+                <span>Do Praia Clube</span>
+              </div>
+            </div>
+
+            <!-- Google Maps em Tempo Real -->
+            <div class="google-maps-embed-frame">
+              <iframe 
+                src="https://maps.google.com/maps?q=Rua+da+Carioca,+400,+Copacabana,+Uberl%C3%A2ndia+-+MG&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                width="100%" 
+                height="220" 
+                style="border:0; display:block;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de Localização NOAR by SCO">
+              </iframe>
             </div>
           </div>
 
-          <div class="location-info-column fade-in-entry">
-            <span class="badge-pill badge-terracotta">Zona Sul Nobre</span>
-            <h2 class="heading-section">É bem aqui, no Patrimônio, que a cidade se <em>encontrou</em></h2>
-
-            <div class="location-list-items">
+          <div class="location-info-column">
+            <div class="location-list-items" style="margin-top: 0;">
               <div class="location-point-row">
                 <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                <p><strong>Rua da Carioca, 400</strong> — Bairro Patrimônio, Uberlândia/MG</p>
+                <p><strong>Rua da Carioca, 400</strong> — Bairro Copacabana, Uberlândia/MG</p>
               </div>
 
               <div class="location-point-row">
@@ -1740,16 +1820,6 @@
                 <p><strong>Praticidade Diária:</strong> supermercados, farmácias e escolas a poucos minutos.</p>
               </div>
             </div>
-
-            <a 
-              href="https://maps.google.com/?q=Rua+da+Carioca,+400,+Patrimônio,+Uberlândia,+MG" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="btn-secondary-outline"
-            >
-              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              Ver localização no Google Maps
-            </a>
           </div>
 
         </div>
@@ -1763,23 +1833,19 @@
       <div class="container">
         <div class="investor-split-grid">
 
-          <div class="investor-lead-text fade-in-entry">
+          <div class="investor-lead-text">
             <span class="badge-pill badge-gold">Alta Atratividade</span>
             <h2 class="heading-section">Um endereço pensado para <em>morar, receber e investir</em></h2>
-            <p class="lead-paragraph" style="margin-bottom: 24px;">
-              A localização colada ao Praia Clube, as tipologias funcionais e o condomínio com lazer no rooftop geram forte demanda tanto para moradores quanto para locações temporárias.
+            <p class="lead-paragraph" style="margin-bottom: 22px;">
+              A localização colada ao Praia Clube, as tipologias funcionais e o condomínio com lazer no rooftop geram forte demanda para moradia e locação.
             </p>
 
             <a href="#cadastro" class="btn-action" onclick="trackLeadAction('investor_cta_click')">
               Quero consultar condições de lançamento
             </a>
-
-            <div class="inv-notice-banner">
-              <strong>Nota de Transparência:</strong> Este material possui caráter meramente informativo e não constitui promessa ou garantia formal de rentabilidade futura.
-            </div>
           </div>
 
-          <div class="investor-cards-wrap fade-in-entry">
+          <div class="investor-cards-wrap">
             <div class="inv-card-benefit">
               <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg>
               <h4>Localização Estratégica</h4>
@@ -1810,16 +1876,16 @@
     </section>
 
     <!-- ============================================================
-         SEÇÃO 7: FICHA DE CADASTRO FINAL
+         SEÇÃO 7: FICHA DE CADASTRO FINAL (ÚLTIMAS UNIDADES)
          ============================================================ -->
     <section class="final-form-section" id="cadastro" aria-label="Formulário de Cadastro">
       <div class="container">
         
-        <div class="final-form-card fade-in-entry">
+        <div class="final-form-card">
           <div class="form-header-box">
-            <span class="badge-pill badge-terracotta">Lançamento Oficial</span>
-            <h2 class="heading-section">Conheça o NOAR antes de todo <em>mundo</em></h2>
-            <p>Preencha seus dados abaixo para receber o book completo, plantas em alta resolução e a tabela de lançamento.</p>
+            <span class="badge-pill badge-terracotta">Sucesso de Vendas · +70% Vendido</span>
+            <h2 class="heading-section">Garanta sua unidade no endereço mais desejado de <em>Uberlândia</em></h2>
+            <p>Após o sucesso de lançamento com mais de 70% das unidades vendidas, preencha seus dados para consultar a disponibilidade atual, plantas e condições especiais.</p>
           </div>
 
           <form id="leadCaptureForm" novalidate>
@@ -1886,17 +1952,17 @@
             </div>
 
             <button type="submit" class="btn-action btn-full-width" id="btnSubmitLead">
-              Quero receber as informações
-              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              Consultar disponibilidade e receber book
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </button>
           </form>
 
           <!-- Confirmação de Envio -->
           <div class="success-confirmation-panel" id="successPanel">
             <div class="success-check-badge">
-              <svg width="34" height="34" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <svg width="30" height="30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
             </div>
-            <h3 class="heading-section" style="margin-bottom:8px;">Solicitação Confirmada!</h3>
+            <h3 class="heading-section" style="margin-bottom:6px;">Solicitação Confirmada!</h3>
             <p class="lead-paragraph">Em instantes nosso consultor enviará o book e as plantas completas em seu WhatsApp.</p>
           </div>
 
@@ -1927,7 +1993,7 @@
           class="footer-insta-btn"
           aria-label="Instagram SCO Incorporadora"
         >
-          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
           @sco.incorporadora
         </a>
       </div>
@@ -1947,14 +2013,14 @@
 
       <div class="footer-bottom-credits">
         <span>© 2025 NOAR by SCO · Todos os direitos reservados.</span>
-        <span>Rua da Carioca, 400 – Patrimônio – Uberlândia/MG</span>
+        <span>Rua da Carioca, 400 – Copacabana – Uberlândia/MG</span>
       </div>
 
     </div>
   </footer>
 
   <!-- ============================================================
-       WHATSAPP FLUTUANTE & BARRA MOBILE
+       WHATSAPP FLUTUANTE (DESKTOP)
        ============================================================ -->
   <div class="wa-floating-anchor" aria-label="Atendimento WhatsApp">
     <span class="wa-speech-bubble">Falar com consultor oficial</span>
@@ -1971,7 +2037,7 @@
   </div>
 
   <!-- ============================================================
-       BARRA STICKY MOBILE
+       BARRA STICKY INFERIOR (MOBILE COMPACTA)
        ============================================================ -->
   <div class="mobile-action-bar" role="navigation" aria-label="Ações Rápidas">
     <a href="#cadastro" class="btn-action" onclick="trackLeadAction('mobile_bar_cta')">
@@ -2163,12 +2229,12 @@
       
       const target = document.getElementById('cadastro');
       if (target) {
-        const top = target.getBoundingClientRect().top + window.scrollY - 80;
+        const top = target.getBoundingClientRect().top + window.scrollY - 70;
         window.scrollTo({ top: top, behavior: 'smooth' });
         setTimeout(() => {
           const nameInput = document.getElementById('form_name');
           if (nameInput) nameInput.focus();
-        }, 500);
+        }, 450);
       }
     }
 
@@ -2195,34 +2261,12 @@
     window.addEventListener('scroll', function() {
       const header = document.getElementById('mainHeader');
       if (!header) return;
-      if (window.scrollY > 40) {
+      if (window.scrollY > 30) {
         header.classList.add('is-scrolled');
       } else {
         header.classList.remove('is-scrolled');
       }
     });
-
-    /* 7. Observer de Fade-In */
-    (function setupFadeIn() {
-      const elements = document.querySelectorAll('.fade-in-entry');
-      if (!elements.length) return;
-
-      if (!('IntersectionObserver' in window)) {
-        elements.forEach(el => el.classList.add('visible'));
-        return;
-      }
-
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      elements.forEach(el => observer.observe(el));
-    })();
   </script>
 </body>
 </html>
